@@ -127,6 +127,8 @@ public class StudentService {
 
     public void updateStudent(Long id, StudentUpdateDto student) {
         Optional<StudentEntity> studentEntity = getStudentById(id);
+        studentEntity.get().setName(student.getName());
+        studentEntity.get().setSecondName(student.getSecondName());
         studentEntity.get().setForm(student.getForm());
         studentEntity.get().setCostPerHour(student.getCostPerHour());
         studentEntity.get().setSex(student.getSex());

@@ -35,6 +35,11 @@ public class ViewController {
         return "mainPage";
     }
 
+    @GetMapping("/schedule")
+    public String showSchedule(){
+        return "schedulePage";
+    }
+
     @GetMapping("/user/info")
     public String showUserInfo(Authentication authentication){
         UserEntity user = (UserEntity) authentication.getPrincipal();
